@@ -1,0 +1,14 @@
+# secrets: LG Developer Mode session token (baked into TV builds only)
+.devmode-token
+.env*
+# personal defaults (server address)
+.local-config.json
+
+# build output
+ipk/
+dist/
+node_modules/
+
+# local tool settings / logs
+.claude/
+*.log

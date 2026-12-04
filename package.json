@@ -1,0 +1,20 @@
+{
+  "name": "manubrium-tv",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Manubrium for LG webOS TVs - a lightweight Jellyfin client",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "tv": "vite build && node scripts/deploy.mjs",
+    "tv:launch": "node scripts/deploy.mjs --launch-only"
+  },
+  "dependencies": {
+    "preact": "^11.2.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "vite": "^8.4.0"
+  }
+}
