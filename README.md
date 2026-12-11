@@ -45,3 +45,7 @@ npm run tv      # build, package, install and launch on the TV
 ```
 
 The token in `.devmode-token` is only baked into TV builds (`npm run build`), never into the dev server.
+
+## License
+
+[GPL-3.0](LICENSE)
